@@ -323,7 +323,8 @@ RUN pip install --no-cache-dir      \
     python-socketio==5.18.1         \
     hdbscan==0.8.44                 \
     open-source-risk-engine==1.8.17.0 \
-    tabpfn==10.3.0
+    tabpfn==10.3.0                  \
+    brotli==1.2.1
 
 # they have older dependency versions that can be ignored
 # https://github.com/onnx/tensorflow-onnx/issues/2328#issuecomment-2682046428

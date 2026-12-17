@@ -211,7 +211,8 @@ RUN pip install --no-cache-dir      \
     click==8.5.1                    \
     highspy==1.16.0                 \
     python-socketio==5.18.1         \
-    tabpfn==10.3.0
+    tabpfn==10.3.0                  \
+    brotli==1.2.1
 
 # Install dwave tool
 RUN dwave install --all -y
